@@ -1,0 +1,23 @@
+export const GOT_PORTRAITS = {
+    'Jon Snow': 'https://thronesapi.com/assets/images/jon-snow.jpg',
+    'Arya Stark': 'https://thronesapi.com/assets/images/arya-stark.jpg',
+    'Sansa Stark': 'https://thronesapi.com/assets/images/sansa-stark.jpeg',
+    'Ned Stark': 'https://thronesapi.com/assets/images/ned-stark.jpg',
+    'Bran Stark': 'https://thronesapi.com/assets/images/bran-stark.jpg',
+    'Tyrion Lannister': 'https://thronesapi.com/assets/images/tyrion-lannister.jpg',
+    'Jaime Lannister': 'https://thronesapi.com/assets/images/jaime-lannister.jpg',
+    'Cersei Lannister': 'https://thronesapi.com/assets/images/cersei.jpg',
+    'Tywin Lannister': 'https://thronesapi.com/assets/images/tywin-lannister.jpg',
+    'Daenerys Targaryen': 'https://thronesapi.com/assets/images/daenerys.jpg',
+    'Aegon Targaryen': 'https://thronesapi.com/assets/images/jon-snow.jpg',
+    'Rhaegar Targaryen': 'https://thronesapi.com/assets/images/viserys-targaryan.jpg',
+    'Robert Baratheon': 'https://thronesapi.com/assets/images/robert-baratheon.jpeg',
+    'Stannis Baratheon': 'https://thronesapi.com/assets/images/stannis.jpg',
+    'Renly Baratheon': 'https://thronesapi.com/assets/images/gendry.jpg',
+    'Theon Greyjoy': 'https://thronesapi.com/assets/images/theon.jpg',
+    'Yara Greyjoy': 'https://thronesapi.com/assets/images/yara-greyjoy.jpg',
+    'Euron Greyjoy': 'https://thronesapi.com/assets/images/euron-greyjoy.jpg',
+    'Oberyn Martell': 'https://thronesapi.com/assets/images/red-viper.jpg',
+    'Ellaria Sand': 'https://thronesapi.com/assets/images/ellaria-sand.jpg',
+    'Doran Martell': 'https://thronesapi.com/assets/images/red-viper.jpg'
+};
